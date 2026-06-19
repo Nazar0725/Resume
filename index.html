@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nazar — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Mono:wght@400;500&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<nav>
+  <span class="nav-logo">nazar.dev</span>
+  <ul class="nav-links">
+    <li><a href="#about">about</a></li>
+    <li><a href="#skills">skills</a></li>
+    <li><a href="#resume">resume</a></li>
+    <li><a href="#contact">contact</a></li>
+  </ul>
+  <button class="nav-burger" id="burger" aria-label="menu">☰</button>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#about" onclick="closeMenu()">about</a>
+  <a href="#skills" onclick="closeMenu()">skills</a>
+  <a href="#resume" onclick="closeMenu()">resume</a>
+  <a href="#contact" onclick="closeMenu()">contact</a>
+</div>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="bg-glow"></div>
+  <div class="hero-grid">
+    <div class="hero-left">
+      <div class="hero-eyebrow">open to opportunities</div>
+      <h1>Nazar<br><em>Hrytsiuk</em></h1>
+      <p class="hero-desc">
+        IT student from Kyiv, curious about how systems work under the hood.
+        I enjoy working with data, networks, and building things — and I'm looking
+        for a place to grow alongside a great team.
+      </p>
+      <div class="hero-cta">
+        <a href="#contact" class="btn-primary">Get in touch</a>
+        <a href="#resume" class="btn-ghost">View resume</a>
+      </div>
+    </div>
+    <div class="hero-right">
+      <div class="stat-card">
+        <div class="stat-icon">🎓</div>
+        <div>
+          <div class="stat-label">University</div>
+          <div class="stat-val">Igor Sikorsky KPI · FICE </div>
+        </div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-icon">📍</div>
+        <div>
+          <div class="stat-label">Location</div>
+          <div class="stat-val">Kyiv, Ukraine · open to remote</div>
+        </div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-icon">🌐</div>
+        <div>
+          <div class="stat-label">Languages</div>
+          <div class="stat-val">Ukrainian (native) · English B2</div>
+        </div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-icon">⚡</div>
+        <div>
+          <div class="stat-label">Status</div>
+          <div class="stat-val">Actively looking for a junior role</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="section-inner">
+    <div class="section-tag">about me</div>
+    <h2>A bit about myself</h2>
+    <div class="about-grid">
+      <div class="about-text">
+        <p>I'm studying Information Systems & Technologies at KPI in Kyiv. Over the past two years I've built a solid base in computer networks, databases, and web development — and I genuinely enjoy digging into how things are connected.</p>
+        <p>I like working on problems that have real consequences, whether that's figuring out why a query is slow or understanding how data flows across a system. I'm not locked into one specific role — I'm looking for a team where I can contribute, learn fast, and take on real responsibility from day one.</p>
+        <p>Outside of my studies, I focus on advancing my English proficiency, sharpening my communication skills, and mastering effective teamwork. I’m always learning and looking for ways to grow both personally and professionally.</p>
+      </div>
+      <div class="about-details">
+        <div class="detail-row">
+          <span class="detail-key">Name</span>
+          <span class="detail-val">Nazar Hrytsiuk</span>
+        </div>
+        <div class="detail-row">
+          <span class="detail-key">Email</span>
+          <span class="detail-val">gritsuknazar12@gmail.com</span>
+        </div>
+        <div class="detail-row">
+          <span class="detail-key">Location</span>
+          <span class="detail-val">Kyiv, Ukraine</span>
+        </div>
+        <div class="detail-row">
+          <span class="detail-key">Degree</span>
+          <span class="detail-val">B.Sc. in progress · KPI · 2024–</span>
+        </div>
+        <div class="detail-row">
+          <span class="detail-key">English</span>
+          <span class="detail-val">B2 </span>
+        </div>
+        <div class="detail-row">
+          <span class="detail-key">Availability</span>
+          <span class="detail-val">Open to opportunities</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <div class="section-inner">
+    <div class="section-tag">skills</div>
+    <h2>What I work with</h2>
+    <div class="skills-grid">
+
+      <div class="skill-card">
+        <div class="skill-card-icon">🌐</div>
+        <div class="skill-card-name">Computer Networks</div>
+        <div class="skill-card-desc">OSI model, TCP/IP stack, IP addressing and subnetting, routing fundamentals. Also familiar with quantum networking concepts and QKD basics.</div>
+        <div class="tags">
+          <span class="tag">OSI model</span>
+          <span class="tag">TCP/IP</span>
+          <span class="tag">Subnetting</span>
+          <span class="tag">QKD basics</span>
+        </div>
+      </div>
+
+      <div class="skill-card">
+        <div class="skill-card-icon">🗄️</div>
+        <div class="skill-card-name">Databases</div>
+        <div class="skill-card-desc">Writing SQL queries, JOINs, indexes, and ACID transactions. Practical experience with both PostgreSQL and MySQL.</div>
+        <div class="tags">
+          <span class="tag">PostgreSQL</span>
+          <span class="tag">MySQL</span>
+          <span class="tag">SQL</span>
+          <span class="tag">ACID</span>
+        </div>
+      </div>
+
+      <div class="skill-card">
+        <div class="skill-card-icon">💻</div>
+        <div class="skill-card-name">Web Development</div>
+        <div class="skill-card-desc">Front-end fundamentals: HTML, CSS, JavaScript. React — components, state, and hooks.</div>
+        <div class="tags">
+          <span class="tag">HTML</span>
+          <span class="tag">CSS</span>
+          <span class="tag">JavaScript</span>
+          <span class="tag">React</span>
+        </div>
+      </div>
+
+      <div class="skill-card">
+        <div class="skill-card-icon">🔌</div>
+        <div class="skill-card-name">APIs & Integrations</div>
+        <div class="skill-card-desc">Understanding of REST API principles, HTTP methods, request/response structure.Familiar with API workflows via Postman</div>
+        <div class="tags">
+          <span class="tag">REST API</span>
+          <span class="tag">Postman</span>
+          <span class="tag">HTTP</span>
+        </div>
+      </div>
+
+      <div class="skill-card">
+        <div class="skill-card-icon">📊</div>
+        <div class="skill-card-name">Analytical Thinking</div>
+        <div class="skill-card-desc">Comfortable working with technical documentation, identifying data inconsistencies, and understanding system-level requirements. Familiar with Scrum basics.</div>
+        <div class="tags">
+          <span class="tag">Documentation</span>
+          <span class="tag">Scrum</span>
+          <span class="tag">Attention to detail</span>
+        </div>
+      </div>
+
+      <div class="skill-card">
+        <div class="skill-card-icon">🌍</div>
+        <div class="skill-card-name">Languages</div>
+        <div class="skill-card-desc">Fluent in Ukrainian. English at B2 level — comfortable reading technical docs, writing professional emails, and holding work conversations.</div>
+        <div class="tags">
+          <span class="tag">Ukrainian — native</span>
+          <span class="tag">English — B2</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- RESUME -->
+<section id="resume">
+  <div class="section-inner">
+    <div class="section-tag">resume</div>
+    <h2>Education</h2>
+    <div class="resume-grid">
+
+      <div>
+        <div class="resume-col-title">// education</div>
+        <div class="timeline-item">
+          <div class="tl-date">2025</div>
+          <div class="tl-title">Bachelor's · Information Systems & Technologies</div>
+          <div class="tl-place">Igor Sikorsky KPI · FICE · Kyiv</div>
+          <div class="tl-desc">Core subjects: Computer Networks, Databases, Algorithms & Data Structures, Web Development (JS, HTML/CSS).</div>
+        </div>
+      </div>
+
+
+
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="contact-inner">
+    <div class="section-tag" style="justify-content:center">contact</div>
+    <h2>Let's talk</h2>
+    <p>I'm actively looking for my first role in IT — internship, part-time, or junior position. If you think there's a fit, I'd love to hear from you.</p>
+    <div class="contact-email">gritsuknazar12@gmail.com</div>
+    <div class="contact-links">
+      <a href="https://www.linkedin.com/in/nazar-hrytsiuk-13815a413" class="contact-link" target="_blank">in LinkedIn</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <span>© Nazar Hrytsiuk · Kyiv, Ukraine · 2025</span>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
